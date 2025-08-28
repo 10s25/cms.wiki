@@ -111,3 +111,5 @@ Exemple avec Google Map :
 "action" affichera un pictogramme générique, sur la carte. Il est possible (et prévu) de proposer d'autres pictogrammes, mais celà n'a pas encore débattu, et la liste des autres choix possibles n'est pas encore arrếtée. 
 
 2. Ajoutez à l'article le mot-clé "action", et publiez-le.
+
+3. Changez sa date pour lui attribuer la date de l'action. (ça n'est pas encore utilisé mais ça permettra d'afficher les actions dans un agenda, en plus de la carte)
