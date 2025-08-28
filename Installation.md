@@ -1,0 +1,28 @@
+Pour installer ce CMS dans un site du 10 septembre 2025:
+
+### Prérequis
+- un **site** "Indignons-nous" : voir https://github.com/10s25/site/wiki
+- un **hébergement** avec le langage php.
+- un compte **mail**, pour créer votre compte "webmestre".
+- et en option, mais recommandée, une **base de données** MySQL (ou MariaDB)
+
+# Installation
+### Installer SPIP
+Téléchargez le fichier ```https://get.spip.net/spip_loader.php``` et uploadez-le dans le dossier /cms de votre site,
+accédez-y avec votre explorateur web, et suivez les instructions.
+
+### Installer les plugins suivants
+OEmbed
+
+### Installer les personnalisations
+
+_(Optionnel: seulement si vous voulez reprendre celles du site national. Vous pouvez aussi choisir de personnaliser votre site autrement)_
+
+Copiez ou liez le dossier ```/cms/squelettes``` dans votre site.
+
+> [!TIP]
+> Si vous l'installez en local pour contribuer aux développements, préférez un lien symbolique, afin de garder séparées vos arborescences GIT.
+
+À ce stade, votre site est installé et fonctionnel.
+Vérifiez en accédant à la page ```https://```_nom_de_domaine.tld_```/cms/?page=visuels```
+
