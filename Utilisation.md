@@ -53,7 +53,7 @@ Vous verrez alors une page de ce genre :
 <img width="1139" height="545" alt="Screenshot 2025-08-28 at 07-32-18 10s25 Telegram Doubs" src="https://github.com/user-attachments/assets/c4dbea56-6bdf-4365-ada0-de363cc98661" />
 
 
-5. Ajoutez un mot-clé existant :
+5. Ajoutez un ou deux mot-clés EXISTANT :
 
 - un mot-clé de type de site, qui détermine l'icône affichée sur notre site et sur la carte.
 
