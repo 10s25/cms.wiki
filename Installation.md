@@ -26,3 +26,8 @@ Copiez ou liez le dossier ```/cms/squelettes``` dans votre site.
 À ce stade, votre site est installé et fonctionnel.
 Vérifiez en accédant à la page ```https://```_nom_de_domaine.tld_```/cms/?page=visuels```
 
+Mais il ne contient pas encore de données, ni les images du CMS source. 
+
+Pour récupérer les images, télchargez le dossier ```/IMG``` du site que vous clonez.
+
+Et téléchargez une sauvegarde de sa base de données. Il en existera bientôt une version "dev" expurgée des données personnelles et/ou sensibles. 
