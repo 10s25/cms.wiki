@@ -44,23 +44,7 @@ Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
 
 
 
-3. Renseignez l'adresse internet (URL), le nom du site (Telegram Doubs, par exemple), et dans le champ Description du site, rentrez les informations suivantes, séparées par une virgule, sans espaces:
-- pour un site non géolocalisé : un code de type de site suffit.
-- pour un site géolocalisé : code de type de site, latitude, longitude
-
-> [!IMPORTANT]
-> Le code de type détermine l'icône affichée sur le site et, le cas échéant, sur la carte. Il peut prendre l'une des valeurs suivantes:
-> - bluesky   
-> - facebookp (pour une **page** Facebook)
-> - facebookg (pour un **groupe** Facebook)
-> - instagram
-> - piaille
-> - signal
-> - site
-> - telegram
-> - tiktok
-> - twitter
-
+3. Renseignez l'adresse internet (URL), le nom du site (Telegram Doubs, par exemple), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la latitude et la longitude, séparée par un virgule, et sans espaces.
 
 
 4. Cliquez sur **Enregistrer**
@@ -69,10 +53,13 @@ Vous verrez alors une page de ce genre :
 <img width="1139" height="545" alt="Screenshot 2025-08-28 at 07-32-18 10s25 Telegram Doubs" src="https://github.com/user-attachments/assets/c4dbea56-6bdf-4365-ada0-de363cc98661" />
 
 
+5. Ajoutez un mot-clé existant :
 
-5. Ajoutez un mot-clé existant (indispensable pour les sites géoréférencés qui doivent être affichés sur la carte), en en sélectionnant un dans la liste puis en cliquant sur **Ajouter**.
+- un mot-clé de type de site, qui détermine l'icône affichée sur notre site et sur la carte.
 
-<img width="778" height="222" alt="Screenshot 2025-08-28 at 07-37-21 10s25 Telegram Doubs" src="https://github.com/user-attachments/assets/8d850e3d-1683-4b39-9116-fbfa815df61f" />
+- et un mot-clé de territoire géographique, pour les sites géoréférencés qui doivent être affichés sur la carte.
+
+<img width="796" height="260" alt="Screenshot 2025-08-29 at 02-18-46 10s25 Telegram AUVERGNE-RHÔNE-ALPES" src="https://github.com/user-attachments/assets/b4edae2a-bc77-4663-b997-0cd996320a41" />
 
 
 
