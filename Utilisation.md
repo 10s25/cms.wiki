@@ -53,7 +53,7 @@ Vous verrez alors une page de ce genre :
 <img width="1139" height="545" alt="Screenshot 2025-08-28 at 07-32-18 10s25 Telegram Doubs" src="https://github.com/user-attachments/assets/c4dbea56-6bdf-4365-ada0-de363cc98661" />
 
 
-5. Ajoutez un ou deux mot-clés EXISTANT :
+5. Ajoutez un ou deux mot-clés EXISTANTS :
 
 - un mot-clé de type de site, qui détermine l'icône affichée sur notre site et sur la carte.
 
@@ -61,7 +61,8 @@ Vous verrez alors une page de ce genre :
 
 <img width="796" height="260" alt="Screenshot 2025-08-29 at 02-18-46 10s25 Telegram AUVERGNE-RHÔNE-ALPES" src="https://github.com/user-attachments/assets/b4edae2a-bc77-4663-b997-0cd996320a41" />
 
-
+> [!CAUTION]
+> Webmestres et admins : ne créez AUCUN nouveau mot-clé.
 
 6. Publiez le site, en passant son statut à "Publié" :
 
