@@ -44,13 +44,15 @@ Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
 
 
 
-3. Renseignez l'adresse internet (URL), le nom du site (Telegram Doubs, par exemple), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la latitude et la longitude, séparée par une virgule, et sans espaces.
+3. Renseignez l'adresse internet (URL), le nom du site (doubs10sep, par exemple: **c'est ce nom qui s'affiche sur le site**), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la latitude et la longitude, séparée par une virgule, et sans espaces.
 
 
 4. Cliquez sur **Enregistrer**
 
 Vous verrez alors une page de ce genre :
-<img width="1139" height="545" alt="Screenshot 2025-08-28 at 07-32-18 10s25 Telegram Doubs" src="https://github.com/user-attachments/assets/c4dbea56-6bdf-4365-ada0-de363cc98661" />
+
+<img width="1121" height="427" alt="Screenshot 2025-08-29 at 08-58-58 10s25 doubs10Sep" src="https://github.com/user-attachments/assets/14472d60-6f2e-4f63-bca2-475410f43e81" />
+
 
 
 5. Ajoutez un ou deux mot-clés EXISTANTS :
