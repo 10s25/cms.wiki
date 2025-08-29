@@ -28,6 +28,6 @@ Vérifiez en accédant à la page ```https://```_nom_de_domaine.tld_```/cms/?pag
 
 Mais il ne contient pas encore de données, ni les images du CMS source. 
 
-Pour récupérer les images, télchargez le dossier ```/IMG``` du site que vous clonez.
+Pour récupérer les images, téléchargez le dossier ```/IMG``` du site que vous clonez.
 
 Et téléchargez une sauvegarde de sa base de données. Il en existera bientôt une version "dev" expurgée des données personnelles et/ou sensibles. 
