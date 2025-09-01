@@ -3,7 +3,7 @@
 
 
 > [!CAUTION]
-> CE MODE D'EMPLOI N'EST PAS À JOUR ! pour vos premiers pas, faites-vous aider par les personnes qui s'en servent déjà.
+> CE MODE D'EMPLOI N'EST PAS À JOUR ! pour vos premiers pas, faites-vous aider par les personnes qui s'en servent déjà, vous y gagnerez du temps.
 
 > [!CAUTION]
 > Ces procédures ne fonctionneront sur les sites locaux ou thématiques que si vous avez [installé le CMS](#Installation) comme expliqué dans ce wiki et crée des pages et des rubriques similaires à celles du site national. 
