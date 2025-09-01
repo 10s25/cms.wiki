@@ -3,6 +3,9 @@
 
 
 > [!CAUTION]
+> CE MODE D'EMPLOI N'EST PAS À JOUR ! pour vos premiers pas, faites-vous aider par les personnes qui s'en servent déjà.
+
+> [!CAUTION]
 > Ces procédures ne fonctionneront sur les sites locaux ou thématiques que si vous avez [installé le CMS](#Installation) comme expliqué dans ce wiki et crée des pages et des rubriques similaires à celles du site national. 
 
 > [!CAUTION]
@@ -100,6 +103,9 @@ Exemple avec Google Map :
 
 "action" affichera un pictogramme générique, sur la carte. Il est possible (et prévu) de proposer d'autres pictogrammes, mais celà n'a pas encore débattu, et la liste des autres choix possibles n'est pas encore arrếtée. 
 
-2. Ajoutez à l'article le mot-clé "action", et publiez-le.
+2. Ajoutez à l'article un mot-clé du groupe "Actions" (AG, Manifestation, ...), et publiez-le.
 
 3. Changez sa date pour lui attribuer la date de l'action. (ça n'est pas encore utilisé mais ça permettra d'afficher les actions dans un agenda, en plus de la carte)
+
+> [!CAUTION]
+> Pour des raisons juridiques et pratiques évidentes, certaines actions (Blocages...) ne seront pas annoncées sur les sites.
