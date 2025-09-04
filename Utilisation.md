@@ -99,13 +99,28 @@ Exemple avec Google Map :
 
 
 # Actions
-1. Pour annoncer une action, publiez DANS LA BONNE RUBRIQUE (Département pour une action décidée par un groupe départemental, par exemple) un article décrivant l'action à venir, et, si et seulement l'action doit être affichée sur la carte, renseignez le champ **Descriptif rapide** ainsi : ```action,latitude,longitude```
+1. Pour annoncer une action, publiez DANS LA BONNE RUBRIQUE (Département pour une action décidée par un groupe départemental, par exemple) un article décrivant l'action à venir, et, si et seulement si l'action doit être affichée sur la carte, renseignez le champ **Descriptif rapide** ainsi : ```latitude,longitude```
 
-"action" affichera un pictogramme générique, sur la carte. Il est possible (et prévu) de proposer d'autres pictogrammes, mais celà n'a pas encore débattu, et la liste des autres choix possibles n'est pas encore arrếtée. 
+"action" affichera un pictogramme générique, sur la carte. Il est possible (et prévu) de proposer d'autres pictogrammes, mais celà n'a pas encore été débattu, et la liste des autres choix possibles n'est pas encore arrếtée. 
 
 2. Ajoutez à l'article un mot-clé du groupe "Actions" (AG, Manifestation, ...), et publiez-le.
 
-3. Changez sa date pour lui attribuer la date de l'action. (ça n'est pas encore utilisé mais ça permettra d'afficher les actions dans un agenda, en plus de la carte)
+3. Changez sa date pour lui attribuer la date de l'action.
 
 > [!CAUTION]
 > Pour des raisons juridiques et pratiques évidentes, certaines actions (Blocages...) ne seront pas annoncées sur les sites.
+
+<details>
+
+<summary>Voir un exemple d'action</summary>
+
+Notez les points importants :
+- l'action est rangée dans le territoire où elle a lieu, ici 
+```Racine du site > Groupe géolocalisés > France > ÎLE-DE-FRANCE >``` 
+- le champ ```Descriptif``` contient la latitude et la longitude du point affiché sur la carte, sépatrée par une virgule, sans espaces.
+- la ```Date de publication en ligne``` est la date de l'action annoncée.
+- on a ajouté le mot-clé de type d'action : ```Assemblée générale```.
+
+<img width="1129" height="902" alt="Screenshot 2025-09-04 at 08-14-56 10s25 GRÈVE ET BLOCAGE INFORMATIQUE" src="https://github.com/user-attachments/assets/c333b27e-1014-41cb-bfde-42ec2feaf1dc" />
+
+</details>
