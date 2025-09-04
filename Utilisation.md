@@ -103,8 +103,6 @@ Attention, si vous faites un copié/collé, il faut remplacer le "/" entre longi
 # Actions
 1. Pour annoncer une action, publiez DANS LA BONNE RUBRIQUE (Département pour une action décidée par un groupe départemental, par exemple) un article décrivant l'action à venir, et, si et seulement si l'action doit être affichée sur la carte, renseignez le champ **Descriptif rapide** ainsi : ```latitude,longitude```
 
-"action" affichera un pictogramme générique, sur la carte. Il est possible (et prévu) de proposer d'autres pictogrammes, mais celà n'a pas encore été débattu, et la liste des autres choix possibles n'est pas encore arrếtée. 
-
 2. Ajoutez à l'article un mot-clé du groupe "Actions" (AG, Manifestation, ...), et publiez-le.
 
 3. Changez sa date pour lui attribuer la date de l'action.
