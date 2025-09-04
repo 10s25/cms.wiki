@@ -78,21 +78,23 @@ Voilà, c'est fait ! Les explications ci-dessus sont très détaillées, mais ne
 
 > [!Tip]
 > Pour trouver la latitude et la longitude d'un lieu, vous pouvez utilisez à peu près n'importe quel site cartographique : elle s'affiche dans la barre d'adresse, d'où vous n'avez qu'à la copier/coller après avoir zoomé sur le lieu.
+<details>
 
-
-
-Exemple avec OpenStreetMap : 
+<summary>Exemple avec OpenStreetMap :+1: </summary>
 
 <img width="807" height="452" alt="Screenshot_20250828_075320" src="https://github.com/user-attachments/assets/d44bc76a-4e5c-4bf1-8344-6b5dbdcfb7c7" />
 
-
 Attention, si vous faites un copié/collé, il faut remplacer le "/" entre longitude et latitude par une ",", dans ce cas.
 
+</details>
 
 
-Exemple avec Google Map : 
+<details>
+
+<summary>Exemple avec Google Map :</summary>
 
 <img width="918" height="496" alt="Screenshot_20250828_075043" src="https://github.com/user-attachments/assets/bd81e21a-4f89-4f13-b89a-5872a0e8d7ee" />
+</details>
 
 > [!NOTE]
 > Une simplification prévue sera d'ajouter une carte interactive directement dans le site, pour ne pas avoir à saisir à la main la latitude et la longitude. En attendant, cette procédure permet déjà d'alimenter la carte automatiquement à partir du site.
@@ -117,7 +119,7 @@ Exemple avec Google Map :
 Notez les points importants :
 - l'action est rangée dans le territoire où elle a lieu, ici 
 ```Racine du site > Groupe géolocalisés > France > ÎLE-DE-FRANCE >``` 
-- le champ ```Descriptif``` contient la latitude et la longitude du point affiché sur la carte, sépatrée par une virgule, sans espaces.
+- le champ ```Descriptif``` contient la latitude et la longitude du point affiché sur la carte, séparées par une virgule, sans espaces.
 - la ```Date de publication en ligne``` est la date de l'action annoncée.
 - on a ajouté le mot-clé de type d'action : ```Assemblée générale```.
 
