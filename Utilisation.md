@@ -2,7 +2,7 @@
 > Pour modifiez le site ou le mettre à jour en suivant ces méthodes, vous devez disposez de **droits d'accès** au CMS du site national, ou avoir crée un site similaire.
 
 > [!CAUTION]
-> N'effectuez QUE les actions explicitées ici (pour l'instant). n'utilisez que les fonctions décrites dans ce mode d'emploi, n'allez pas tout casser parce que vous avez des droits d'admin qui vous permettent de faire d'autres choses, encore inutiles pour l'instant, mais qui serviront bientôt.
+> N'effectuez QUE les actions explicitées ici (pour l'instant). N'utilisez que les fonctions décrites dans ce mode d'emploi. D'autres actions peuvent avoir des effets indésirables, donc **prudence** !
 
 # Visuels
 Pour ajouter de nouvelles images à la page Visuels, deux méthodes:
