@@ -1,13 +1,6 @@
 > [!IMPORTANT]
 > Pour modifiez le site ou le mettre à jour en suivant ces méthodes, vous devez disposez de **droits d'accès** au CMS du site national, ou avoir crée un site similaire.
 
-
-> [!CAUTION]
-> CE MODE D'EMPLOI N'EST PAS À JOUR ! pour vos premiers pas, faites-vous aider par les personnes qui s'en servent déjà, vous y gagnerez du temps.
-
-> [!CAUTION]
-> Ces procédures ne fonctionneront sur les sites locaux ou thématiques que si vous avez [installé le CMS](#Installation) comme expliqué dans ce wiki et crée des pages et des rubriques similaires à celles du site national. 
-
 > [!CAUTION]
 > N'effectuez QUE les actions explicitées ici (pour l'instant). n'utilisez que les fonctions décrites dans ce mode d'emploi, n'allez pas tout casser parce que vous avez des droits d'admin qui vous permettent de faire d'autres choses, encore inutiles pour l'instant, mais qui serviront bientôt.
 
