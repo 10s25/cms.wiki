@@ -47,8 +47,21 @@ Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
 
 
 
-3. Renseignez l'adresse internet (URL), le nom du site (doubs10sep, par exemple: **c'est ce nom qui s'affiche sur le site**), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la latitude et la longitude, séparée par une virgule, et sans espaces.
+3. Renseignez l'adresse internet (**URL**), le **nom du site** (```doubs10sep```, par exemple: **c'est ce nom qui s'affiche sur le site**), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la **latitude** et la **longitude**, séparée par une virgule, et sans espaces.
 
+<details>
+
+<summary>Nommage des sites: cliquez ici pour savoir quel nom mettre</summary>
+
+Telegram : on met le nom du groupe Telegram **seulement quand il est différent du nom du territoire du groupe local** qui l'a crée ! Sinon, on met le **lien d'invitation** au groupe (c'est un code du genre ```+FAOiwCmuv1dhMDA0```)
+
+Facebook : nom du groupe ou de la page Facebook.
+
+Signal : nom du groupe Signal s'il est différent du nom du territoire, ou code d'accès sinon (exemple: ```CjQKIN2LgVhgVNtj8KIaZSVF4xs37h1UAbjqlPM2hpanmUFqEhAV_lOSajP2e72HA38QdGXf```).
+
+Autres : toujours le même principe, on met le nom du groupe **quand il est diffférent du nom du territoire**, ou, sinon, le code d'accès.
+
+</details>
 
 4. Cliquez sur **Enregistrer**
 
@@ -60,7 +73,7 @@ Vous verrez alors une page de ce genre :
 
 5. Ajoutez un ou deux mot-clés EXISTANTS :
 
-- un mot-clé de type de site, qui détermine l'icône affichée sur notre site et sur la carte.
+- un mot-clé de type de site, qui détermine l'icône affichée sur notre site (et sur la carte, pour les groupes liés à un territoire).
 
 - et un mot-clé de territoire géographique, pour les sites géoréférencés qui doivent être affichés sur la carte.
 
@@ -80,7 +93,7 @@ Voilà, c'est fait ! Les explications ci-dessus sont très détaillées, mais ne
 > Pour trouver la latitude et la longitude d'un lieu, vous pouvez utilisez à peu près n'importe quel site cartographique : elle s'affiche dans la barre d'adresse, d'où vous n'avez qu'à la copier/coller après avoir zoomé sur le lieu.
 <details>
 
-<summary>Exemple avec OpenStreetMap :+1: </summary>
+<summary>Exemple avec OpenStreetMap : </summary>
 
 <img width="807" height="452" alt="Screenshot_20250828_075320" src="https://github.com/user-attachments/assets/d44bc76a-4e5c-4bf1-8344-6b5dbdcfb7c7" />
 
