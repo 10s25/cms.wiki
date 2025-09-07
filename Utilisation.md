@@ -118,7 +118,7 @@ Attention, si vous faites un copié/collé, il faut remplacer le "/" entre longi
 
 <details>
 
-<summary>**Voir un exemple** d'action</summary>
+**<summary>Voir un exemple d'action</summary>**
 
 Notez les points importants :
 - l'action est rangée dans le territoire où elle a lieu, ici 
@@ -133,7 +133,7 @@ Notez les points importants :
 
 <details>
 
-<summary>**Ajouter un fichier pdf** à une action</summary>
+**<summary>Ajouter un fichier pdf à une action</summary>**
 
 - quand l'article est en modification, ajoutez le fichier pdf :
 
