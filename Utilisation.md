@@ -118,7 +118,7 @@ Attention, si vous faites un copié/collé, il faut remplacer le "/" entre longi
 
 <details>
 
-<summary>Voir un exemple d'action</summary>
+<summary>**Voir un exemple** d'action</summary>
 
 Notez les points importants :
 - l'action est rangée dans le territoire où elle a lieu, ici 
@@ -128,5 +128,34 @@ Notez les points importants :
 - on a ajouté le mot-clé de type d'action : ```Assemblée générale```.
 
 <img width="1129" height="902" alt="Screenshot 2025-09-04 at 08-14-56 10s25 GRÈVE ET BLOCAGE INFORMATIQUE" src="https://github.com/user-attachments/assets/c333b27e-1014-41cb-bfde-42ec2feaf1dc" />
+
+</details>
+
+<details>
+
+<summary>**Ajouter un fichier pdf** à une action</summary>
+
+- quand l'article est en modification, ajoutez le fichier pdf :
+
+<img width="314" height="290" alt="Screenshot 2025-09-08 at 00-02-23 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/06fca441-b6a8-4cbe-9525-47763f14273b" />
+
+- puis cliquez sur ce bouton ```Modifier```et **AJOUTEZ EN `VIGNETTE``` l'image du pdf** :
+
+<img width="310" height="333" alt="Screenshot 2025-09-08 at 00-03-07 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/505c34b8-60db-46c0-a2f9-7806a2720ec4" />
+
+Comme ceci :
+
+<img width="987" height="628" alt="Screenshot 2025-09-08 at 00-10-28 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/8f1635aa-60cd-45a9-bfbc-d4c918bdb9e7" />
+
+
+- et enfin, placez-vous dans la zone ```Texte``` de l'article, et cliquez sur le lien ```center``` affiché dans l'encadré du document que vous venez d'ajouter (à gauche de l'article). Ça insère un code du genre ```<doc260|center>``` dans votre article.
+
+<img width="666" height="466" alt="Screenshot 2025-09-08 at 00-05-51 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/a66bfb86-3af2-453a-8ae7-6cb0970ee19b" />
+
+- vous pouvez immédiatement **prévisualiser le résultat** en cliquant sur ```Voir``` :
+
+<img width="1143" height="714" alt="Screenshot 2025-09-08 at 00-07-48 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/28c29f33-36da-41b2-b546-9549360bcd12" />
+
+- c'est tout bon ? alors un dernier clic, sur ```Enregistrer```, et c'est fini !
 
 </details>
