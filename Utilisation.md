@@ -32,6 +32,62 @@ Pour publier, changez le statut de votre article en cours de rédaction en le me
 > [!CAUTION]
 > En attendant que tous les groupes se soient approprié cet outil, un (trop) petit groupe de volontaires s'est chargé de saisir ces données à la place des groupes qui ne sont pas déjà organisés pour le faire eux-même directement. CE N'EST NI UNE BONNE SOLUTION, NI UNE SOLUTION PÉRENNE, car celà crée un inévitable goulot d'étranglement et une centralisation qui ne correspond pas à l'esprit de notre mouvement.
 
+
+# Actions
+1. Pour annoncer une action, publiez DANS LA BONNE RUBRIQUE (Département pour une action décidée par un groupe départemental, par exemple) un article décrivant l'action à venir, et, si et seulement si l'action doit être affichée sur la carte, renseignez le champ **Descriptif rapide** ainsi : ```latitude,longitude```
+
+2. Ajoutez à l'article un mot-clé du groupe "Actions" (AG, Manifestation, ...), et publiez-le.
+
+3. Changez sa date pour lui attribuer la date de l'action.
+
+> [!CAUTION]
+> Pour des raisons juridiques et pratiques évidentes, certaines actions (Blocages...) ne seront pas annoncées sur les sites.
+
+<details>
+
+**<summary>Voir un exemple d'action</summary>**
+
+Notez les points importants :
+- l'action est rangée dans le territoire où elle a lieu, ici 
+```Racine du site > Groupe géolocalisés > France > ÎLE-DE-FRANCE >``` 
+- le champ ```Descriptif``` contient la latitude et la longitude du point affiché sur la carte, séparées par une virgule, sans espaces.
+- la ```Date de publication en ligne``` est la date de l'action annoncée.
+- on a ajouté le mot-clé de type d'action : ```Assemblée générale```.
+
+<img width="1129" height="902" alt="Screenshot 2025-09-04 at 08-14-56 10s25 GRÈVE ET BLOCAGE INFORMATIQUE" src="https://github.com/user-attachments/assets/c333b27e-1014-41cb-bfde-42ec2feaf1dc" />
+
+</details>
+
+<details>
+
+**<summary>Ajouter un fichier pdf à une action</summary>**
+
+- quand l'article est en modification, ajoutez le fichier pdf :
+
+<img width="314" height="290" alt="Screenshot 2025-09-08 at 00-02-23 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/06fca441-b6a8-4cbe-9525-47763f14273b" />
+
+- puis cliquez sur ce bouton ```Modifier```et **AJOUTEZ EN `VIGNETTE``` l'image du pdf** :
+
+<img width="310" height="333" alt="Screenshot 2025-09-08 at 00-03-07 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/505c34b8-60db-46c0-a2f9-7806a2720ec4" />
+
+Comme ceci :
+
+<img width="987" height="628" alt="Screenshot 2025-09-08 at 00-10-28 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/8f1635aa-60cd-45a9-bfbc-d4c918bdb9e7" />
+
+
+- et enfin, placez-vous dans la zone ```Texte``` de l'article, et cliquez sur le lien ```center``` affiché dans l'encadré du document que vous venez d'ajouter (à gauche de l'article). Ça insère un code du genre ```<doc260|center>``` dans votre article.
+
+<img width="666" height="466" alt="Screenshot 2025-09-08 at 00-05-51 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/a66bfb86-3af2-453a-8ae7-6cb0970ee19b" />
+
+- vous pouvez immédiatement **prévisualiser le résultat** en cliquant sur ```Voir``` :
+
+<img width="1143" height="714" alt="Screenshot 2025-09-08 at 00-07-48 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/28c29f33-36da-41b2-b546-9549360bcd12" />
+
+- c'est tout bon ? alors un dernier clic, sur ```Enregistrer```, et c'est fini !
+
+</details>
+
+
 # Visuels
 Pour ajouter de nouvelles images à la page Visuels, deux méthodes:
 
@@ -56,7 +112,7 @@ Et associez le document à l'article "Visuels", en cliquant sur le lien ```Ajout
 # Doléances
 Pour ajouter une doléance, ajouter un article dans la rubrique ```Doléances```. Donnez lui un titre, qui facilitera les recherches, mais qui n'est pas affiché.
 
-# Groupes
+# Lien vers les sites ou les RS d'un groupe
 Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
 
 1. Allez dans le rubrique parente. Pour un groupe départemental, par exemple, c'est la rubrique régionale. Pour un groupe local, c'est le département.
@@ -134,56 +190,3 @@ Attention, si vous faites un copié/collé, il faut remplacer le "/" entre longi
 > Une simplification prévue sera d'ajouter une carte interactive directement dans le site, pour ne pas avoir à saisir à la main la latitude et la longitude. En attendant, cette procédure permet déjà d'alimenter la carte automatiquement à partir du site.
 
 
-# Actions
-1. Pour annoncer une action, publiez DANS LA BONNE RUBRIQUE (Département pour une action décidée par un groupe départemental, par exemple) un article décrivant l'action à venir, et, si et seulement si l'action doit être affichée sur la carte, renseignez le champ **Descriptif rapide** ainsi : ```latitude,longitude```
-
-2. Ajoutez à l'article un mot-clé du groupe "Actions" (AG, Manifestation, ...), et publiez-le.
-
-3. Changez sa date pour lui attribuer la date de l'action.
-
-> [!CAUTION]
-> Pour des raisons juridiques et pratiques évidentes, certaines actions (Blocages...) ne seront pas annoncées sur les sites.
-
-<details>
-
-**<summary>Voir un exemple d'action</summary>**
-
-Notez les points importants :
-- l'action est rangée dans le territoire où elle a lieu, ici 
-```Racine du site > Groupe géolocalisés > France > ÎLE-DE-FRANCE >``` 
-- le champ ```Descriptif``` contient la latitude et la longitude du point affiché sur la carte, séparées par une virgule, sans espaces.
-- la ```Date de publication en ligne``` est la date de l'action annoncée.
-- on a ajouté le mot-clé de type d'action : ```Assemblée générale```.
-
-<img width="1129" height="902" alt="Screenshot 2025-09-04 at 08-14-56 10s25 GRÈVE ET BLOCAGE INFORMATIQUE" src="https://github.com/user-attachments/assets/c333b27e-1014-41cb-bfde-42ec2feaf1dc" />
-
-</details>
-
-<details>
-
-**<summary>Ajouter un fichier pdf à une action</summary>**
-
-- quand l'article est en modification, ajoutez le fichier pdf :
-
-<img width="314" height="290" alt="Screenshot 2025-09-08 at 00-02-23 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/06fca441-b6a8-4cbe-9525-47763f14273b" />
-
-- puis cliquez sur ce bouton ```Modifier```et **AJOUTEZ EN `VIGNETTE``` l'image du pdf** :
-
-<img width="310" height="333" alt="Screenshot 2025-09-08 at 00-03-07 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/505c34b8-60db-46c0-a2f9-7806a2720ec4" />
-
-Comme ceci :
-
-<img width="987" height="628" alt="Screenshot 2025-09-08 at 00-10-28 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/8f1635aa-60cd-45a9-bfbc-d4c918bdb9e7" />
-
-
-- et enfin, placez-vous dans la zone ```Texte``` de l'article, et cliquez sur le lien ```center``` affiché dans l'encadré du document que vous venez d'ajouter (à gauche de l'article). Ça insère un code du genre ```<doc260|center>``` dans votre article.
-
-<img width="666" height="466" alt="Screenshot 2025-09-08 at 00-05-51 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/a66bfb86-3af2-453a-8ae7-6cb0970ee19b" />
-
-- vous pouvez immédiatement **prévisualiser le résultat** en cliquant sur ```Voir``` :
-
-<img width="1143" height="714" alt="Screenshot 2025-09-08 at 00-07-48 10s25 Assemblée Populaire Dimanche 7 septembre 14h" src="https://github.com/user-attachments/assets/28c29f33-36da-41b2-b546-9549360bcd12" />
-
-- c'est tout bon ? alors un dernier clic, sur ```Enregistrer```, et c'est fini !
-
-</details>
