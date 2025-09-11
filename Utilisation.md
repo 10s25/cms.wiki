@@ -40,9 +40,6 @@ Pour publier, changez le statut de votre article en cours de rédaction en le me
 
 3. Changez sa date pour lui attribuer la date de l'action.
 
-> [!CAUTION]
-> Pour des raisons juridiques et pratiques évidentes, certaines actions (Blocages...) ne seront pas annoncées sur les sites.
-
 <details>
 
 **<summary>Voir un exemple d'action</summary>**
@@ -86,6 +83,9 @@ Comme ceci :
 - c'est tout bon ? alors un dernier clic, sur ```Enregistrer```, et c'est fini !
 
 </details>
+
+> [!CAUTION]
+> Pour des raisons juridiques et pratiques évidentes, certaines actions (Blocages...) ne seront pas annoncées sur les sites.
 
 
 # Visuels
