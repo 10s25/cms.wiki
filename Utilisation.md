@@ -4,6 +4,34 @@
 > [!CAUTION]
 > N'effectuez QUE les actions explicitées ici (pour l'instant). N'utilisez que les fonctions décrites dans ce mode d'emploi. D'autres actions peuvent avoir des effets indésirables, donc **prudence** !
 
+# Publications des groupes
+Tous les groupes peuvent utiliser ce CMS pour y publier leurs comptes-rendus, y annoncer leurs actions (qui sont alors affichées sur la carte avec un lien présentant l'action, des images ou des documents optionnels, et un **plan d'accès**).
+Chaque groupe est administrateur de ses pages: il peut y créer des sous-rubriques, y publier des articles, y référencer des sites web ou des liens vers ses réseaux sociaux... Il peut également chosir de ne référencer qu'une redirection vers son site local.
+Nous organisons en plus des mini-formations en ligne (annoncées sur Telegram) pour montrer aux personnes qui se chargent de ces publications comment on fait.
+
+> [!CAUTION]
+> pour publiez l'annonce d'une action, voyez plus bas dans cette page.
+
+Pour publier pour votre groupe:
+
+- allez dans la rubrique du territoire de votre groupe, comme par exemple : 
+<img width="864" height="34" alt="Screenshot 2025-09-11 at 23-23-47 10s25 Chalon_Creusot_Montceau" src="https://github.com/user-attachments/assets/463006bb-65aa-4f6f-bba6-3bb286d67101" />
+
+- cliquez sur "Publier un nouvel article".
+
+- rédigez-le.
+
+- ajoutez éventuellement des documents, des images, des liens vers des vidéos externes...
+
+- publiez
+
+Pour publier, changez le statut de votre article en cours de rédaction en le mettant "proposé à l'évaluation" ou à "publié en ligne". _Vous devez avoir les droits "Admin" pour pouvoir publiez directement._
+
+<img width="305" height="462" alt="Screenshot 2025-09-11 at 23-27-45 10s25 10 septembre rassemblement place de Beaune 7h" src="https://github.com/user-attachments/assets/ad86a124-da28-4224-b074-b331ddec7264" />
+
+> [!CAUTION]
+> En attendant que tous les groupes se soient approprié cet outil, un (trop) petit groupe de volontaires s'est chargé de saisir ces données à la place des groupes qui ne sont pas déjà organisés pour le faire eux-même directement. CE N'EST NI UNE BONNE SOLUTION, NI UNE SOLUTION PÉRENNE, car celà crée un inévitable goulot d'étranglement et une centralisation qui ne correspond pas à l'esprit de notre mouvement.
+
 # Visuels
 Pour ajouter de nouvelles images à la page Visuels, deux méthodes:
 
