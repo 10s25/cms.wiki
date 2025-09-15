@@ -174,6 +174,7 @@ Voilà, c'est fait ! Les explications ci-dessus sont très détaillées, mais ne
 
 > [!Tip]
 > Pour trouver la latitude et la longitude d'un lieu, vous pouvez utilisez à peu près n'importe quel site cartographique : elle s'affiche dans la barre d'adresse, d'où vous n'avez qu'à la copier/coller après avoir zoomé sur le lieu.
+> Et vous pouvez aussi utiliser la **carte interactive intégrée**, et son **moteur de recherche**. 
 <details>
 
 <summary>Exemple avec OpenStreetMap : </summary>
@@ -191,8 +192,4 @@ Attention, si vous faites un copié/collé, il faut remplacer le "/" entre longi
 
 <img width="918" height="496" alt="Screenshot_20250828_075043" src="https://github.com/user-attachments/assets/bd81e21a-4f89-4f13-b89a-5872a0e8d7ee" />
 </details>
-
-> [!NOTE]
-> Une simplification prévue sera d'ajouter une carte interactive directement dans le site, pour ne pas avoir à saisir à la main la latitude et la longitude. En attendant, cette procédure permet déjà d'alimenter la carte automatiquement à partir du site.
-
 
