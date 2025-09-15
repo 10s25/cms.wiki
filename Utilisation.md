@@ -36,6 +36,9 @@ Pour publier, changez le statut de votre article en cours de rédaction en le me
 # Actions
 1. Pour annoncer une action, publiez DANS LA BONNE RUBRIQUE (Département pour une action décidée par un groupe départemental, par exemple) un article décrivant l'action à venir, et, si et seulement si l'action doit être affichée sur la carte, renseignez le champ **Descriptif rapide** ainsi : ```latitude,longitude```
 
+> [!TIP]
+> Pour entrer la latitude et la longitude, vous poouvez aussi utiliser la **carte interactive**, en cliquant sur le bouton ```Géolocaliser```
+
 2. Ajoutez à l'article un mot-clé du groupe "Actions" (AG, Manifestation, ...), et publiez-le.
 
 3. Changez sa date pour lui attribuer la date de l'action.
@@ -125,6 +128,9 @@ Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
 
 
 3. Renseignez l'adresse internet (**URL**), le **nom du site** (```doubs10sep```, par exemple: **c'est ce nom qui s'affiche sur le site**), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la **latitude** et la **longitude**, séparée par une virgule, et sans espaces.
+
+> [!TIP]
+> Pour entrer la latitude et la longitude, vous poouvez aussi utiliser la **carte interactive**, en cliquant sur le bouton ```Géolocaliser```
 
 <details>
 
