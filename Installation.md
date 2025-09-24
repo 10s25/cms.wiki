@@ -12,9 +12,9 @@ Téléchargez le fichier ```https://get.spip.net/spip_loader.php``` et uploadez-
 accédez-y avec votre explorateur web, et suivez les instructions.
 
 ### Installer les plugins suivants
-OEmbed, Social tags
+```OEmbed```, ```Social tags```
 
-### Installer le plugin 10s25
+### Installer le plugin ```10s25```
 
 _(Optionnel: seulement si vous voulez copier le site national. Vous pouvez aussi choisir de personnaliser votre site autrement)_
 
