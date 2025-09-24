@@ -12,13 +12,13 @@ Téléchargez le fichier ```https://get.spip.net/spip_loader.php``` et uploadez-
 accédez-y avec votre explorateur web, et suivez les instructions.
 
 ### Installer les plugins suivants
-OEmbed
+OEmbed, Social tags
 
-### Installer les personnalisations
+### Installer le plugin 10s25
 
-_(Optionnel: seulement si vous voulez reprendre celles du site national. Vous pouvez aussi choisir de personnaliser votre site autrement)_
+_(Optionnel: seulement si vous voulez copier le site national. Vous pouvez aussi choisir de personnaliser votre site autrement)_
 
-Copiez ou liez le dossier ```/cms/squelettes``` dans votre site.
+Copiez ou liez le dossier ```/cms/plugins/10s25``` dans votre site, puis activez ce plugin.
 
 > [!TIP]
 > Si vous l'installez en local pour contribuer aux développements, préférez un lien symbolique, afin de garder séparées vos arborescences GIT.
