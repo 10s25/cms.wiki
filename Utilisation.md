@@ -127,7 +127,7 @@ Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
 
 
 
-3. Renseignez l'adresse internet (**URL**), le **nom du site** (```doubs10sep```, par exemple: **c'est ce nom qui s'affiche sur le site**), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la **latitude** et la **longitude**, séparée par une virgule, et sans espaces.
+3. Renseignez l'adresse internet (**URL**), le **nom du site** (```doubs10sep```, par exemple: **c'est ce nom qui s'affiche sur le site**), et pour un site géolocalisé rentrez dans le champ ```Description du site```, la **latitude** et la **longitude**, séparée par une virgule, et sans espaces. Vous pouvez y ajouter un texte après la latitude et la longitude, séparé lui aussi par une virgule, qui s’affichera sur la carte interactive.
 
 > [!TIP]
 > Pour entrer la latitude et la longitude, vous poouvez aussi utiliser la **carte interactive**, en cliquant sur le bouton ```Géolocaliser```
@@ -142,7 +142,7 @@ Facebook : nom du groupe ou de la page Facebook.
 
 Signal : nom du groupe Signal s'il est différent du nom du territoire, ou code d'accès sinon (exemple: ```CjQKIN2LgVhgVNtj8KIaZSVF4xs37h1UAbjqlPM2hpanmUFqEhAV_lOSajP2e72HA38QdGXf```).
 
-Autres : toujours le même principe, on met le nom du groupe **quand il est diffférent du nom du territoire**, ou, sinon, le code d'accès.
+Autres : toujours le même principe, on met le nom du groupe **quand il est différent du nom du territoire**, ou, sinon, le code d'accès.
 
 </details>
 
