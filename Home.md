@@ -20,7 +20,7 @@ Comme pour tout choix technique, il y a aussi quelques inconvénients:
 # Plugin 10s25
 
 Les développements spécifiques réalisés pour le mouvement 10s25 sont regroupés dans un plugin, et consistent principalement en templates HTML et en CSS, avec un peu de JS pour la géolocalisation de groupes ou d'actions.
-C'est facile, à la portée de tout développeur. Celles et ceux de l'équipe qui ne connaissait pas du tout SPIP s'y sont mis très très vite (en quelques heures, le temps d'installer leur config "dev" et de commencer à coder).
+C'est facile, à la portée de tout développeur. Celles et ceux de l'équipe qui ne connaissaient pas du tout SPIP s'y sont mis très très vite (en quelques heures, le temps d'installer leur config "dev" et de commencer à coder).
 
 > [!TIP]
 > Si vous voulez proposer une PR, ne vous jetez pas sur le premier exemple trouvé sur le web. Vérifiez la doc récente, et cherchez les solutions simples. Par exemple, pour "ajaxifier" un morceau de page sous SPIP, il suffit de l'enclore dans un ```<div class="ajax"></div>```.
