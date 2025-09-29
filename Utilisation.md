@@ -114,6 +114,9 @@ Et associez le document à l'article "Visuels", en cliquant sur le lien ```Ajout
 
 # Doléances
 Pour ajouter une doléance, ajouter un article dans la rubrique ```Doléances```. Donnez lui un titre, qui facilitera les recherches, mais qui n'est pas affiché.
+Les doléances peuvent également être proposées à la publication directement depuis le site public. Il ne reste plus alors qu'à les publier après s'être assuré qu'il ne s'agit pas d'un spam ou d'un troll.
+
+
 
 # Lien vers les sites ou les RS d'un groupe
 Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
