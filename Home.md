@@ -1,5 +1,20 @@
 Bienvenue sur le wiki du système de gestion de contenus de CERTAINS sites du mouvement du 10 septembre 2025.
 
+# Fonctionnalités principales :
+* annuaire de **groupes** territoriaux ou thématiques;
+* [publications](https://github.com/10s25/cms/wiki/Utilisation#publications-des-groupes) des groupes territoriaux (Compte-rendus d'Assemblés Populaires, ou tout autre type d'article produit par le groupe);
+* annuaire de liens vers [les sites ou les RS d'un groupe](https://github.com/10s25/cms/wiki/Utilisation#lien-vers-les-sites-ou-les-rs-dun-groupe), géolocalisation pour les groupes géolocalisés quelque part;
+* annonces d'[actions](https://github.com/10s25/cms/wiki/Utilisation#actions) géolocalisées, avec **plan d'accès**, description détaillée, images, documents, boutons de **partage sur les réseaux** sociaux et bouton d'**ajout à son agenda personnel**;
+* source de la [carte interactive](https://umap.openstreetmap.fr/fr/map/10s25-indignons-nous_1261654#6/47.421/3.713) publiée sur nos sites statiques;
+* publication de [doléances](https://github.com/10s25/cms/wiki/Utilisation#dol%C3%A9ances);
+* publication de [revendications](https://github.com/10s25/cms/wiki/Utilisation#revendications);
+* publication de [vidéos](https://github.com/10s25/cms/wiki/Utilisation#vid%C3%A9os) **externes** (Youtube, ...);
+* publication de [visuels](https://github.com/10s25/cms/wiki/Utilisation#visuels);
+* ...
+
+
+# Pourquoi SPIP ?
+
 Le CMS utilisé est [SPIP](https://www.spip.net/fr_rubrique91.html). Ce [logiciel libre](url) qui existe depuis plusieurs décennies est constamment modernisé.
 Pour un projet militant tel que le mouvement du 10 septembre, il présente plusieurs atouts:
 * charge serveur trois fois moindre qu'un Wordpress.
