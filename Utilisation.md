@@ -117,6 +117,10 @@ Pour ajouter une doléance, ajouter un article dans la rubrique ```Doléances```
 Les doléances peuvent également être proposées à la publication directement depuis le site public. Il ne reste plus alors qu'à les publier après s'être assuré qu'il ne s'agit pas d'un spam ou d'un troll.
 
 
+# Revendications
+Pour ajouter une revendication, parcourez les catégories de revendications proposées, et ajouter un article à la rubrique adéquate.
+Le titre de l'article doit résumer clairement la revendication, et le texte de cet article peut fournir de plus ampls explications, des liens, des documents, des images, des vidéos externes ...
+
 
 # Lien vers les sites ou les RS d'un groupe
 Pour ajouter un lien vers un réseau social ou un site web d'un groupe:
