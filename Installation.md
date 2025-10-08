@@ -12,7 +12,7 @@ Téléchargez le fichier ```https://get.spip.net/spip_loader.php``` et uploadez-
 accédez-y avec votre explorateur web, et suivez les instructions.
 
 ### Installer les plugins suivants
-```OEmbed```, ```Social tags```
+```OEmbed```, ```Social tags```, ```Notation```
 
 ### Installer le plugin ```10s25```
 
