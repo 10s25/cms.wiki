@@ -91,6 +91,12 @@ Comme ceci :
 > Pour des raisons juridiques et pratiques évidentes, certaines actions (Blocages...) ne seront pas annoncées sur les sites.
 
 
+
+# Vidéos
+Pour ajouter une nouvelle vidéo, allez sur l'article Vidéos (rubrique Ressources), et ajoutez-lui une vidéo **externe**, en allant en bas de la page et en cliquant sur ```Ajouter un document```. Choisissez "Depuis Internet", et renseignez le champ "Référencer un document sur l’internet" avec l'adresse de la page de la vidéo que vous ajoutez. 
+
+
+
 # Visuels
 Pour ajouter de nouvelles images à la page Visuels, deux méthodes:
 
