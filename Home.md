@@ -15,7 +15,7 @@ Bienvenue sur le wiki du système de gestion de contenus de CERTAINS sites du mo
 
 # Pourquoi SPIP ?
 
-Le CMS utilisé est [SPIP](https://www.spip.net/fr_rubrique91.html). Ce [logiciel libre](url) qui existe depuis plusieurs décennies est constamment modernisé.
+Le CMS utilisé est [SPIP](https://www.spip.net/fr_rubrique91.html). Ce [logiciel libre](https://www.gnu.org/philosophy/free-sw.fr.html) qui existe depuis plusieurs décennies est constamment modernisé.
 Pour un projet militant tel que le mouvement du 10 septembre, il présente plusieurs atouts:
 * charge serveur trois fois moindre qu'un Wordpress.
 * back-office très simple, facile à prendre en main très vite par des militant-e-s pas férus d'informatique.
