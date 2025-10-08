@@ -11,8 +11,17 @@ Pour installer ce CMS dans un site du 10 septembre 2025:
 Téléchargez le fichier ```https://get.spip.net/spip_loader.php``` et uploadez-le dans le dossier /cms de votre site,
 accédez-y avec votre explorateur web, et suivez les instructions.
 
+
+
 ### Installer les plugins suivants
-```OEmbed```, ```Social tags```, ```Notation```
+
+_(avec le gestionnaire de plugins)_
+
+* [```Notation```](https://contrib.spip.net/Notation-d-elements-SPIP)
+* [```OEmbed```](https://contrib.spip.net/oEmbed-4407)
+* [```Social tags```](https://contrib.spip.net/Social-tags)
+
+
 
 ### Installer le plugin ```10s25```
 
