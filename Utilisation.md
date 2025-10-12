@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Pour modifiez le site ou le mettre à jour en suivant ces méthodes, vous devez disposez de **droits d'accès** au CMS du site national, ou avoir crée un site similaire.
+> Pour modifiez le site ou le mettre à jour en suivant ces méthodes, vous devez disposez de **droits d'accès** au CMS du site national (inscription sur https://10s25.ovh/cms/ecrire), ou avoir crée un site similaire.
 
 > [!CAUTION]
 > N'effectuez QUE les actions explicitées ici (pour l'instant). N'utilisez que les fonctions décrites dans ce mode d'emploi. D'autres actions peuvent avoir des effets indésirables, donc **prudence** !
