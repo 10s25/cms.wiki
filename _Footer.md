@@ -1,1 +1,1 @@
-[10s25.ovh](https://10s25.ovh/)
+<p align="center"><a href="https://10s25.ovh/">10s25.ovh</a></p>
