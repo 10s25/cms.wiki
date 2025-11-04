@@ -38,6 +38,12 @@ Pour publier, changez le statut de votre article en cours de rédaction en le me
 
 > [!TIP]
 > Pour entrer la latitude et la longitude, vous pouvez aussi utiliser la **carte interactive**, en cliquant sur le bouton ```Géolocaliser```
+> Ou en effectuant une recherche depuis la carte
+<img width="1337" height="745" alt="image" src="https://github.com/user-attachments/assets/a81be362-e0c4-4e09-81f1-658e55fe8a76" />
+<img width="1247" height="659" alt="image" src="https://github.com/user-attachments/assets/3c48338d-39f5-4955-8b0b-9063e639809a" />
+Puis en effectuant un click droitsr l'endroit souhaité, puis clic sur la géolocalisation
+<img width="859" height="633" alt="image" src="https://github.com/user-attachments/assets/b5912cf1-1b87-45f3-8801-d69dc781b81c" />
+
 
 2. Ajoutez à l'article un mot-clé du groupe "Actions" (AG, Manifestation, ...), et publiez-le.
 
